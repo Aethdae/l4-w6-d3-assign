@@ -60,7 +60,7 @@ export default function UpdatingUser({ user, onCancel, onSubmit }) {
           <button
             onClick={() => onCancel()}
             aria-description="cancel"
-            className={buttonClasses.join(" ") + " bg-red-800"}
+            className={buttonClasses.join(" ") + " bg-red-800 hover:bg-red-700"}
           >
             Cancel
           </button>

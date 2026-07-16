@@ -62,7 +62,6 @@ export default function UserManagement() {
         throw new Error("Unable to add user!");
       }
       const data = await res.json();
-      console.log("added user");
       getUsers();
     } catch (error) {
       console.error(error);

@@ -1,4 +1,4 @@
-export const transitionClasses = ["duration-100", "transition-all", "delay-50"];
+export const transitionClasses = ["duration-100", "transition-all", "delay-20"];
 export const buttonClasses = [
   "bg-blue-600",
   "border-black",
@@ -10,6 +10,7 @@ export const buttonClasses = [
   "hover:bg-blue-400",
   "active:bg-blue-300",
   "active:scale-[90%]",
+  "cursor-pointer",
   ...transitionClasses,
 ];
 
@@ -26,65 +27,4 @@ export const textInputClasses = [
   "border-black",
   "rounded-sm",
   "px-2",
-];
-export const bigHeaderClasses = [
-  "text-4xl",
-  "self-center",
-  "text-coral-100",
-  "font-bold",
-  "shadow-sm",
-  "text-shadow-sm",
-  "text-shadow-white",
-  "md:text-5xl",
-  "lg:text-6xl",
-];
-
-export const mediumHeaderClasses = [
-  "text-3xl",
-  "py-2",
-  "self-center",
-  "text-coral-100",
-  "bg-steel-700",
-  "font-bold",
-  "text-shadow-white",
-  "text-center",
-  "lg:text-4xl",
-];
-
-export const workoutCardClasses = [
-  "flex",
-  "flex-col",
-  "gap-2",
-  "justify-center",
-  "items-center",
-  "bg-steel-600",
-  "shadow-md",
-  "mx-4",
-  "border-2",
-  "border-steel-900/40",
-  "rounded-xl",
-  "text-white",
-  "p-2",
-];
-
-export const listClasses = [
-  "flex",
-  "flex-col",
-  "items-center",
-  "bg-sapphire-700",
-  "gap-2",
-  "w-full",
-  "p-2",
-  "text-white",
-  "md:text-xl",
-  "lg:text-2xl",
-];
-
-export const heroSectionClasses = [
-  "min-h-[30vh]",
-  "max-w-[90%]",
-  "flex",
-  "md:max-w-[60%]",
-  "lg:max-w-[50%]",
-  "w-full",
 ];

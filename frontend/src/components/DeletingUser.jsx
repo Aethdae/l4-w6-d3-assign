@@ -20,7 +20,7 @@ export default function DeletingUser({ user, onCancel, onDelete }) {
           </button>
           <button
             aria-description="delete"
-            className={buttonClasses.join(" ") + " bg-red-800"}
+            className={buttonClasses.join(" ") + " bg-red-800 hover:bg-red-700"}
             onClick={() => onDelete()}
           >
             Delete
